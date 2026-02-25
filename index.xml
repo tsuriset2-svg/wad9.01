@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="users.xsl"?>
+<college>
+    <user>
+        <id>1</id>
+        <name>Tejaswanth Surisetty</name>
+        <role>Student</role>
+        <department>CSE</department>
+        <email>tejjj@gmail.com</email>
+    </user>
+
+    <user>
+        <id>2</id>
+        <name>Sneha Reddy</name>
+        <role>Student</role>
+        <department>ECE</department>
+        <email>sneha@gmail.com</email>
+    </user>
+
+    <user>
+        <id>3</id>
+        <name>Sheik Ahamad Kadar Mnoj</name>
+        <role>Faculty</role>
+        <department>CSE</department>
+        <email>sheikmnoj@gmail.com</email>
+    </user>
+
+    <user>
+        <id>4</id>
+        <name>Jeeth potnuru</name>
+        <role>Student</role>
+        <department>IT</department>
+        <email>jeep@gmail.com</email>
+    </user>
+
+    <user>
+        <id>5</id>
+        <name>Vikram Veli</name>
+        <role>Faculty</role>
+        <department>Mechanical</department>
+        <email>vikramveli@gmail.com</email>
+    </user>
+
+    <user>
+        <id>6</id>
+        <name>Mithun.D</name>
+        <role>Student</role>
+        <department>Civil</department>
+        <email>mithunda@gmail.com</email>
+    </user>
+
+    <user>
+        <id>7</id>
+        <name>Kiran Sabbavaram</name>
+        <role>Student</role>
+        <department>CSE</department>
+        <email>kiran@gmail.com</email>
+    </user>
+
+    <user>
+        <id>8</id>
+        <name>Suresh Kumar</name>
+        <role>Faculty</role>
+        <department>CSE</department>
+        <email>sureshkumar@gmail.com</email>
+    </user>
+
+    <user>
+        <id>9</id>
+        <name>Vijay Verma</name>
+        <role>Student</role>
+        <department>CSE</department>
+        <email>viju@gmail.com</email>
+    </user>
+
+    <user>
+        <id>10</id>
+        <name>Amir khan</name>
+        <role>Faculty</role>
+        <department>CSE</department>
+        <email>amirkhan@gmail.com</email>
+    </user>
+</college>
